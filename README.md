@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 <h1 align="left">Hi there 👋, I'm Andrew</h1>
 <h3 align="left">AI Engineer & Full-Stack Developer</h3>
 
-- 🔭 I'm currently building **enterprise AI agent infrastructure** at IgniteIQ
+- 🔭 I'm currently building **enterprise AI agent infrastructure**
 - 🎓 I studied @ the <a href="https://www.colorado.edu/">**University of Colorado**</a>
 - 🌱 I'm currently deep in **AI agents, RAG, and MCP tooling**
 - 👯 I'm looking to collaborate on any open-source project
